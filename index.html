@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>谷禹阳 - 个人简历</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .resume-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e5799, #207cca);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .name {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .title {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .contact-item i {
+            font-size: 1.2rem;
+        }
+        
+        section {
+            padding: 30px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        section:last-child {
+            border-bottom: none;
+        }
+        
+        h2 {
+            color: #1e5799;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eaeaea;
+            font-size: 1.5rem;
+        }
+        
+        .basic-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        
+        .info-item {
+            margin-bottom: 10px;
+        }
+        
+        .info-label {
+            font-weight: 600;
+            color: #555;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .skill-tag {
+            background: #eef5ff;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid #d0e1ff;
+        }
+        
+        .education-item, .project-item, .experience-item {
+            margin-bottom: 25px;
+        }
+        
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+        
+        .item-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .item-time {
+            color: #666;
+            font-style: italic;
+        }
+        
+        .item-subtitle {
+            color: #1e5799;
+            margin-bottom: 10px;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 10px 0;
+        }
+        
+        .tech-item {
+            background: #f0f8ff;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.85rem;
+            color: #1e5799;
+        }
+        
+        ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .awards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .award-item {
+            background: #fff9e6;
+            padding: 10px 15px;
+            border-radius: 8px;
+            border-left: 4px solid #ffcc00;
+        }
+        
+        @media (max-width: 768px) {
+            .resume-container {
+                border-radius: 0;
+            }
+            
+            header {
+                padding: 30px 20px;
+            }
+            
+            .name {
+                font-size: 2rem;
+            }
+            
+            section {
+                padding: 20px;
+            }
+            
+            .item-header {
+                flex-direction: column;
+            }
+            
+            .item-time {
+                margin-top: 5px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="resume-container">
+        <header>
+            <h1 class="name">谷禹阳</h1>
+            <div class="title">智能科学与技术专业 | 西北大学</div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>1820603153@qq.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>139-4831-0420</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>内蒙古自治区呼和浩特市</span>
+                </div>
+            </div>
+        </header>
+        
+        <section class="basic-info-section">
+            <h2>基本信息</h2>
+            <div class="basic-info">
+                <div class="info-item">
+                    <span class="info-label">年龄：</span>
+                    <span>21岁</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">政治面貌：</span>
+                    <span>共青团员</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">民族：</span>
+                    <span>汉族</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">籍贯：</span>
+                    <span>内蒙古自治区呼和浩特市</span>
+                </div>
+            </div>
+        </section>
+        
+        <section class="education-section">
+            <h2>教育背景</h2>
+            <div class="education-item">
+                <div class="item-header">
+                    <div class="item-title">西北大学 - 智能科学与技术专业</div>
+                    <div class="item-time">2022年9月 - 2026年7月（大四在读）</div>
+                </div>
+                <p><strong>主修课程：</strong>模式识别与机器学习、人工智能、数据结构、数据库系统、计算机组成原理、计算机网络、操作系统等。</p >
+            </div>
+        </section>
+        
+        <section class="skills-section">
+            <h2>技术技能</h2>
+            <div class="skills">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">MATLAB</span>
+                <span class="skill-tag">SQL Server</span>
+                <span class="skill-tag">Dev-C++</span>
+                <span class="skill-tag">Scikit-learn</span>
+                <span class="skill-tag">TensorFlow</span>
+                <span class="skill-tag">Pandas</span>
+                <span class="skill-tag">NumPy</span>
+                <span class="skill-tag">Matplotlib</span>
+            </div>
+        </section>
+        
+        <section class="project-section">
+            <h2>项目经验</h2>
+            <div class="project-item">
+                <div class="item-header">
+                    <div class="item-title">基于机器学习探究ADHD与血液微量元素关系的研究</div>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-item">Python</span>
+                    <span class="tech-item">Scikit-learn</span>
+                    <span class="tech-item">TensorFlow</span>
+                    <span class="tech-item">Pandas</span>
+                    <span class="tech-item">NumPy</span>
+                    <span class="tech-item">Matplotlib</span>
+                </div>
+                <p><strong>项目描述：</strong>使用机器学习与深度学习技术，分析和验证注意力缺陷多动障碍(ADHD)与血液中微量元素之间的潜在关联关系。</p >
+                <p><strong>我的工作：</strong></p >
+                <ul>
+                    <li>数据预处理与特征工程</li>
+                    <li>构建和训练机器学习模型</li>
+                    <li>使用深度学习网络进行模式识别</li>
+                    <li>结果验证与统计分析</li>
+                </ul>
+                <p><strong>项目成果：</strong>成功发现并验证了特定微量元素与ADHD症状之间的相关性，为临床诊断提供了数据支持。</p >
+            </div>
+            
+            <div class="project-item">
+                <div class="item-header">
+                    <div class="item-title">象棋软件开发项目</div>
+                </div>
+                <p><strong>项目描述：</strong>作为项目负责人，完成一款象棋软件的开发。</p >
+                <p><strong>我的工作：</strong></p >
+                <ul>
+                    <li>完成了象棋打谱、棋钟两方面的基本逻辑功能实现</li>
+                    <li>进行简单API封装</li>
+                    <li>后续协助搭档进行集成测试</li>
+                    <li>完善了棋盘上的功能和对弈规则</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section class="awards-section">
+            <h2>奖项及特长</h2>
+            <div class="awards">
+                <div class="award-item">
+                    <i class="fas fa-trophy"></i> 2023-2024年三等奖学金
+                </div>
+                <div class="award-item">
+                    <i class="fas fa-language"></i> 英语六级
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
